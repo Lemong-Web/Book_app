@@ -1,0 +1,30 @@
+[
+    {
+        "title": "The Legend of Sleepy Hollow",
+        "description": "data/description/SleepyHollow.txt",
+        "author": "Washington Irving",
+        "image": "data/images/image1.jpg",
+        "genre": ["Short Stories, American Literature, Mythology, Legends & Folklore"],
+        "chapters": [
+            {
+                "chapterID": "01",
+                "chapterName": "The Legend of Sleepy Hollow",
+                "content": ""
+            }
+        ]
+    },
+    {
+        "title": "Leviathan ",
+        "description": "data/description/leviathan.txt",
+        "author": "Thomas Hobbes",
+        "image": "",
+        "genre": ["Philosophy"],
+        "chapters": [
+            {
+                "chapterID": "01",
+                "chapterName": "",
+                "content": ""
+            }
+        ]
+    }
+]
